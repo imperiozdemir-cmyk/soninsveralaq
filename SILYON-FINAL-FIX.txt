@@ -1,0 +1,9 @@
+SİLYON FINAL FIX V2
+
+- SİLYON, kullanıcının seçtiği 1. gerçek fotoğraftan alındı.
+- Koyu arka plan otomatik ayrıldı; yalnızca kapak kaldı.
+- Kaynak beyaz/gri tonu kaldırıldı; CNC ışık-gölge yapısı korundu.
+- SİLYON diğer modellerle dengeli görünecek şekilde yeniden ölçeklendirildi.
+- SİLYON görseli DoorRenderer.tsx içine gömüldü.
+- Artık src/assets/models/silyon.png dosyası eksik olsa bile build bozulmaz.
+- 20 renk ve yeni renk uyarı metni korunmuştur.

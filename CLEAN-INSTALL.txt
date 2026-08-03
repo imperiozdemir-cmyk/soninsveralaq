@@ -1,0 +1,16 @@
+VERALAQ CLEAN FRESH BUILD
+
+Bu paket yeni GitHub reposuna ve yeni Google AI Studio projesine sıfırdan yüklemek için hazırlanmıştır.
+
+İçerik:
+- 12 kapak modeli
+- SİLYON doğru master görseli
+- 20 VERALAQ renk seçeneği
+- NCS Colour resmi HEX karşılıkları
+- IBIZA: RAL 9016
+- AMORE: Yıldız Entegre Kum Beji VT_538
+- Mevcut VERALAQ site tasarımı
+- Dinamik model renk değiştirme sistemi
+
+ÖNEMLİ:
+Bu paketi eski repo üzerine değil, yeni ve boş bir GitHub reposuna yükleyin.

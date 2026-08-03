@@ -1,0 +1,10 @@
+VERALAQ FULL FIX
+
+- SİLYON: kullanıcının seçtiği 1. gerçek SİLYON fotoğrafı master olarak kullanıldı.
+- 12 modelin tamamı kaynak renginden arındırıldı.
+- Her model nötr ışık/gölge haritasına dönüştürüldü.
+- Renk sistemi artık seçilen HEX rengini doğrudan uygular.
+- Eski master fotoğraflardaki mavi, bej, gri vb. renkler seçilen tonu etkilemez.
+- 20 renk korunmuştur.
+- Renk uyarı metni kullanıcının onayladığı metinle güncellenmiştir.
+- Model assetleri src/assets/models içine alınarak Vite tarafından doğrudan paketlenir.
